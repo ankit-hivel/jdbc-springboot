@@ -23,7 +23,9 @@ public class JdbcSpringbootApplication {
         svc.addStudent(s);
 
         List<Student> students = svc.getStudents();
-        System.out.println(students);
+        for (Student student: students){
+            System.out.println(student.getName());
+        }
 
     }
 
